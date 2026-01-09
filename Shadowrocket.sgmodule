@@ -82,6 +82,11 @@ DOMAIN-SUFFIX,*.copilot.microsoft.com,PROXY
 DOMAIN-SUFFIX,copilot.chat.bing.com,PROXY
 DOMAIN-SUFFIX,*.bingapis.com,PROXY
 
+# Kraken
+DOMAIN-SUFFIX,kraken.com,Kraken
+DOMAIN-SUFFIX,sardine.ai,Kraken
+DOMAIN-SUFFIX,nsureapi.com,Kraken
+
 [Map Local]
 
 [MITM]
