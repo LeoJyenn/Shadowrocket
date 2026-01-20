@@ -87,6 +87,9 @@ DOMAIN-SUFFIX,kraken.com,Kraken
 DOMAIN-SUFFIX,sardine.ai,Kraken
 DOMAIN-SUFFIX,nsureapi.com,Kraken
 
+# 自定义
+DOMAIN-SUFFIX,dcn.pp.ua,DIRECT
+
 [Map Local]
 
 [MITM]
