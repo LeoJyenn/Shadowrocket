@@ -87,19 +87,6 @@ DOMAIN-SUFFIX,kraken.com,Kraken
 DOMAIN-SUFFIX,sardine.ai,Kraken
 DOMAIN-SUFFIX,nsureapi.com,Kraken
 
-# 美团众包
-# 1. 拦截标准 NTP 协议对时
-AND,((PROTOCOL,UDP),(DST-PORT,123)),REJECT
-# 2. 彻底封杀所有相关域名（全端口封锁，斩断所有域名马甲）
-DOMAIN-KEYWORD,meituan,REJECT
-DOMAIN-KEYWORD,dianping,REJECT
-DOMAIN-SUFFIX,sankuai.com,REJECT
-# 3. 封锁逃跑用的非常规秘密端口
-DST-PORT,8500,REJECT
-# 4. 斩断美团核心服务器 IP 段（彻底堵死纯 IP 走私暗道）
-IP-CIDR,103.37.142.0/24,REJECT
-IP-CIDR,103.37.152.0/24,REJECT
-
 # 自定义
 DOMAIN-SUFFIX,dcn.pp.ua,DIRECT
 
